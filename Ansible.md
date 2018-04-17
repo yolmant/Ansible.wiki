@@ -1,4 +1,4 @@
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Ansible_logo.svg/2000px-Ansible_logo.svg.png)
+![](https://azuqua.com/wp-content/uploads/2018/04/AppLogo_Ansible_Tower.png)
 
 
 
