@@ -16,4 +16,4 @@ Ansible has two types of servers: controlling machines and nodes. First, there i
 
 Unlike Puppet or Chef it doesn’t use an agent on the remote host. Instead Ansible uses SSH which is assumed to be installed on all the systems you want to manage. Also it’s written in Python which needs to be installed on the remote host. This means that you don’t have to setup a client server environment before using Ansible, you can just run it from any of your machines and from the clients point of view there is no knowledge of any Ansible server
 
-<p aling="center"><img src="https://tekslate.com/tutorials/ansible/"></p>
+<p align="center"><img src="https://tekslate.com/tutorials/ansible/"></p>
