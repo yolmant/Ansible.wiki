@@ -8,7 +8,7 @@ With Ansible you can start to do real work in just minutes due to its simple, hu
 <p align="center"> <img src="https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2016/12/Nasa-Case-Study-What-Is-Ansible-Edureka.png"> </p>
 
 
-Ansible automation language runs through playbooks. Playbooks are Playbooks contain set of policies that you want your remote systems to enforce, or a set of steps in a general IT process. Playbooks are written and developed in a simple text language, syntax that are use in playbooks are totally different from normal commands. this is due to Ansible's architecture
+Ansible automation language runs through playbooks. Playbooks are Ansible’s configuration management scripts. they contain set of policies that you want in your remote systems to enforce, or a set of steps in a general IT process. Playbooks are written and developed in a simple text language, syntax that are use in playbooks are totally different from normal commands. this is due to Ansible's architecture
 
 ## Architecture
 
