@@ -42,3 +42,15 @@ Secondly, there is the task section. in this section, you will introduce the lis
               owner=apache group=apache mode=0644
       - name: (Enable it on System Boot)
         service: name=httpd enabled=yes
+
+And finally, we have the notification and handler. notify will contain the reference to the handler to be triggered. the handler is similar to the task. however, it will run when there have been changes in the client system
+
+        notify:
+        - start apache
+      handlers:
+      - name: start apache
+        service: name=httpd state=started 
+
+After we have create our playbook, we finally can run it from our servers. the playbook can easily run using this command:
+
+      ansible-playbook -l IP_address httpd.yml --ask-become-pass
