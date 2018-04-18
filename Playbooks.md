@@ -1,0 +1,1 @@
+Ansible is extraordinarily simple. the playbooks are human and machine readable. everyone can easily create and read a playbook. 
