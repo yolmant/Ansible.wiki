@@ -24,10 +24,21 @@ Ansible is extraordinarily simple. the playbooks are human and machine readable.
 
 In the example above, the file .yml will install and run the apache server. for this plabook, we must create a html file that will work as a template for the web server to observer in the browsers. this temple must be created in the next directory: /etc/ansible/index.html as it is placed in the source of the .yml file
 
-the whole .yml file is diveded in three differents section and it is really sensitive to spaces. it's organization willl depends on levels of indentation. for the first section, you add the group or host pattern, the remote usr account, the user of root to install packages and the escaltion method for it.
+The whole .yml file is diveded in three differents section and it is really sensitive to spaces. each file most start with the three dashes. it's organization willl depends on levels of indentation. for the first section, you add the group or host pattern, the remote usr account, the user of root to install packages and the escaltion method for it.
 
       ---
       - hosts: web-servers
       remote_user: raj
       become: yes
       become_method: su
+
+Secondly, there is the task section. in this section, you will introduce the list of task that will be executed by ansible in order against all machines that match the host patter before mentioned. In this case, it install the httpd packages and place the template (.html file) created in the intance.
+
+      tasks:
+      - name: Installing Latest version of Apache
+        yum: pkg=httpd state=latest
+      - name: Copying the demo file
+        template: src=/etc/ansible/index.html dest=/var/www/html
+              owner=apache group=apache mode=0644
+      - name: (Enable it on System Boot)
+        service: name=httpd enabled=yes
