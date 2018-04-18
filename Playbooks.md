@@ -21,3 +21,13 @@ Ansible is extraordinarily simple. the playbooks are human and machine readable.
         handlers:
         - name: start apache
           service: name=httpd state=started
+
+In the example above, the file .yml will install and run the apache server. for this plabook, we must create a html file that will work as a template for the web server to observer in the browsers. this temple must be created in the next directory: /etc/ansible/index.html as it is placed in the source of the .yml file
+
+the whole .yml file is diveded in three differents section and it is really sensitive to spaces. it's organization willl depends on levels of indentation. for the first section, you add the group or host pattern, the remote usr account, the user of root to install packages and the escaltion method for it.
+
+      ---
+      - hosts: web-servers
+      remote_user: raj
+      become: yes
+      become_method: su
